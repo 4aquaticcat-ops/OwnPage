@@ -1,2 +1,11 @@
 @charset "UTF-8";
 
+p { /*Man ska ha med minst 3 CSS egenskaper för stilsättning av text skall användas*/
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+    font-weight: lighter;
+};
+
+/* Navigeringslänkarna ska ha olika stil - hover osv....
+
+*/
