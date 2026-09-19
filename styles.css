@@ -1,9 +1,16 @@
 @charset "UTF-8";
 
+body {
+    font-family: 'Courier New', Courier, sans-serif; /*Standard fonter...*/
+
+}
+
 p { /*Man ska ha med minst 3 CSS egenskaper för stilsättning av text skall användas*/
-    font-family: 'Courier New', Courier, monospace;
-    font-size: medium;
+    
+    font-size: 100%; /*eller 1.5rem eller em ex*/
     font-weight: lighter;
+    text-align: center
+    /*line-height: ; */ 
 };
 
 /* Navigeringslänkarna ska ha olika stil - hover osv....
