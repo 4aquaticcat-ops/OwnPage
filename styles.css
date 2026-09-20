@@ -4,6 +4,8 @@ body {
     font-family: 'Courier New', Courier, sans-serif;
     /*Standard fonter...*/
     background-color: rgb(189, 237, 180);
+    display: grid;
+    grid-template-columns: ;
 
 }
 
