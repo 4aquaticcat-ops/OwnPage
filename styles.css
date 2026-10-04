@@ -1,59 +1,102 @@
 @charset "UTF-8";
 
-body {
-    font-family: 'Courier New', Courier, sans-serif;
-    /*Standard fonter...*/
-    background-color: rgb(189, 237, 180);
-    display: grid;
-    grid-template-columns: ;
+html {
+    
+    font-family: 'Hachi Maru Pop', Arial, Helvetica, sans-serif;
+    
+
+    /**Sizes**/
+    /**Colors**/
+    --header-text-color:#1a1208;
+    --standard-text-color:#543a09;
+    --small-text-color: #3f2b06;
+    --highlighting-color: #564083, #fdae02;
+    --button-color:#c78919;
+
+    /**Gradient colors**/
+    --other-background-color-blue:86, 64, 130;
+    --other-background-color-yellow: 255, 176, 1;
+    --body-background-color-blue: 241, 238, 249;
+    --body-background-color-yellow: 255, 241, 212;
+
+    --section1-light-yellow: 237, 177, 50;
+    --section1-dark-yellow: 182, 138, 76;
+        color: var(--standard-text-color)
+    
+    
+}
+
+:root {
+background:  linear-gradient(to top, rgba(var(--other-background-color-yellow)), rgba(var(--other-background-color-blue)));
 
 }
+
+
+nav {
+    background-color: rgba(0, 0, 255, 0.319);
+}
+
+
+#profileImage {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+} 
+
+h1 {
+    font-family: 'Water Brush', Arial, Helvetica, sans-serif;
+    color: var(--header-text-color);
+    font-size: 75px;
+    
+}
+
+.socialLink {
+    width: 35px;
+    height: 35px;
+}
+
 
 p {
-    /*Man ska ha med minst 3 CSS egenskaper för stilsättning av text skall användas*/
-
-    font-size: 100%;
-    /*eller 1.5rem eller em ex*/
-    font-weight: lighter;
-    text-align: center;
-        /*line-height: ; */
+    font-family: 'Autour One', Arial, Helvetica, sans-serif;
+    color: var(--small-text-color);
 }
 
-section {
-    background-color: rgba(255, 0, 0, 0.212);
-    margin-bottom: 10px;
-    padding: 10px;
+
+body {
+    
+max-width: 300px;
+margin: 100px auto;
+background: linear-gradient(to bottom, rgba(var(--body-background-color-blue)), rgba(var(--body-background-color-yellow)));
+padding: 50px;
+border-radius: 5rem;
+
+
 }
 
-;
 
-/* Navigeringslänkarna ska ha olika stil - hover osv....
+#section1 {
+         background: linear-gradient(to top, rgba(var(--section1-dark-yellow)), rgba(var(--section1-light-yellow), 1));
+         border-radius: 5%;
 
-*/
-.boxfun {
-
-    border: 10px dotted red;
 }
 
-.boxfun div {
+#section2 {
+         background: rgba(212, 212, 255, 0.636);
 
-    width: 50px;
-    height: 50px;
-    padding: 10px;
-    margin: 50px;
-    display: block;
+    
 }
 
-/* BOX FUN */
+#section3 {
+        background-color: rgba(255, 212, 212, 0.6);
 
-#box1 {
-    background-color: rgb(208, 184, 45);
 }
 
-#box2 {
-    background-color: rgb(114, 128, 221);
+#section4 {
+        background-color: rgba(212, 255, 219, 0.671);
+
+    
 }
 
-#box3 {
-    background-color: rgb(28, 56, 236);
+footer {
+    background-color: rgb(232, 232, 31);
 }
