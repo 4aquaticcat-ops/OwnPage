@@ -5,58 +5,91 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aquatticcat</title>
     <link rel="stylesheet" href="styles.css">
-    <link href='https://fonts.googleapis.com/css?family=Water Brush' rel='stylesheet'>
-    <link href='https://fonts.googleapis.com/css?family=Hachi Maru Pop' rel='stylesheet'>
-    <link href='https://fonts.googleapis.com/css?family=Autour One' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Water+Brush' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Hachi+Maru+Pop' rel='stylesheet'>
+    <link href='https://fonts.googleapis.com/css?family=Autour+One' rel='stylesheet'>
 </head>
 <body>   
     <div class = "default-site">
     <header>
-        <div class="profileImageContainer">
-        <img src = "images/profile-light.jpg" alt="user profile, bird, light color" id="profileImage">
-        <!-- <img src = "images/logo-instagram.png" alt="Instagram logo button link">
-        <img src = "images/logo-discord.png" alt="Discord logo button link">
-        <img src = "images/logo-patreon.png" alt="Patreon logo button link"> -->
-        </div>
-        <h1>Aquatticcat</h1>    
+        <div class="profile">
+        <img src = "images/profile-light.jpg" alt="user profile, bird, light color" id="profile-image">
+        <h1>Aquatticcat</h1>   
+        
         <nav>   
-            <ul class="nav-links">
-                <li><a href="#profile">ABOUT ME</a></li>
-                <li><a href="#section1">ARTIST</a></li>
-                <li><a href="#section2">PROGRAMMING</a></li>
-                <li><a href="#section3">RECENT POSTS</a></li>
+            <!---Real navigation-->
+            <!---Should be moved outside as fixed-->
+            <ul class="section-links">
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#art">ARTIST</a></li>
+                <li><a href="#program">PROGRAM</a></li>
+                <li><a href="#posts">POSTS</a></li>
             </ul>
         </nav>
+        </div> 
     </header>
     <main>  
-        <section id="profile">
-            <h2>ABOUT ME:</h2>
-            <p>Hi, I'm dying</p>
+        <!---Button navigations-->
+        <!---Main, works as background-->
+        <!---Changing grid to behave...? dont have time...-->
 
-        </section>
-        <section id="section1" class="active">
-            <h2>MIXED MEDIA ARTIST</h2>
-            <p>Yay</p>
-
-        </section>
-        <section id="section2" class="active">
-            <h2>PROGRAMMER</h2>
-            <p>Coding</p>
+        <div class="sections">
+        <section id="about">
+            <h2>ABOUT ME</h2>
+            <p>Hi, I am a programming student and artist!<br>
+                
+                Languages: Swedish, English <br> 
+                Beginner level: Spanish, Japanese. 
+                
+               
+            </p>
+            <hr>
             
 
         </section>
-        <section id="section3" class="active">
-            <h2>RECENT POSTS</h2>
-            <p>Coding</p>
+        <section id="art">
+            <h2>MIXED MEDIA ARTIST</h2>
+            <!--Future buttons?-->
+            <p><b>Illustration | Comics | Concept Art</b></p>
+            <p>I am a self-taught digital artist with traditional art roots.
+                Currently making webcomics and a portfolio for this site.
+                The images on this site is my own. 
+            </p>
+            <hr>
 
         </section>
+        <section id="program">
+            <h2>PROGRAMMER</h2>
+            <!--Future buttons?-->
+            <p><b>Student | Game Modder | Design</b></p>
+            <p>Currently learning <b>HTML,</b> <b>CSS</b> and <b>JavaScript.</b></p>
+            <p>I occasionally do custom content, things 
+                like meshes and servers. Right now, my
+                focus is on cementing my understanding
+                of programming.
+            <p>
+            <hr>
+            
+            
+
+        </section>
+        <section id="posts">
+            <h2>RECENT POSTS</h2>
+            <p>Date: 2026-10-08.</p>
+            <p>At current time the page is being constructed.</p>
+            
+
+        </section>
+        </div>
+
     </main>
     <footer>
-        <div class="icon">Ⓒ</div>
-         <p>CONTACT: </p>
+
          <p>by Fanny Wendel</p>
+         <p>CONTACT A: fw222uf@student.lnu.se</p>
+         <p>CONTACT B: 4aquaticcat@gmail.com</p>
          
-    <footer>
+    </footer>
     </div>
     
 </body>

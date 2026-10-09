@@ -9,233 +9,236 @@ textarea {
   font-size: inherit;
 }
 
-
 :root {
         
 
     /**Sizes**/
-    --header-font-size: 30px;
-    --standard-font-size: 16px;
-    --small-font-size: 12px;
+    --header-font-size: 400%;
+    --standard-font-size: 70%;
+    --small-text: 10px;
+
+    /**Fonts**/
+    --header-fontfamily: 'Water Brush', Arial, Helvetica, sans-serif;
+    --standard-fontfamily: 'Hachi Maru Pop', Arial, Helvetica, sans-serif;
+    --smalltext-fontfamily: 'Autour One', Arial, Helvetica, sans-serif;
+
     /**Colors**/
     --header-text-color:#1a1208;
     --standard-text-color:#543a09;
     --small-text-color: #3f2b06;
-    --highlighting-color: #564083, #fdae02;
-    --button-color:#c78919;
+    --highlighting-color: #564083;
+    --button-color:#c88a19;
+    --hover-color:#fdae02;
+    --hover-font: #ffffff;
+    --section-color: #fef8ee;
 
     /**Gradient colors**/
-    --body-background-color-blue:86, 64, 130;
-    --body-background-color-yellow: 255, 176, 1;
-
-
+    --body-bluegradient:86, 64, 130;
+    --body-yellowgradient: 255, 176, 1;
     --section1-light-yellow: 237, 177, 50;
     --section1-dark-yellow: 182, 138, 76;
+
+    font-family: var(--smalltext-fontfamily);
+    color: var(--small-text-color);
+    font-size: var(--small-text);
     
 
 }
 
+html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;    
+}
+
+/*Responsive images*/
 img {
     max-width: 100%;
     height: auto;
 }
 
+/*Try not to make long words or url push out width*/
+p, h1, h2 {
+    padding: 0;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
 
-
-html {
-    color: var(--standard-text-color);
-    background:  linear-gradient(to top, rgba(var(--body-background-color-yellow)), rgba(var(--body-background-color-blue)));
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+h1 {
+    font-family: var(--header-fontfamily);
+    color: var(--header-text-color);
+    font-size: var(--header-font-size);
+    margin-right: 30px;
+    padding: 0;
+    
 }
 
 
+h2 {
+    font-family: var(--standard-fontfamily);
+    color: var(--standard-text-color);
+
+
+}
+
+
+/*Gradient background*/
+body {
+    background:linear-gradient(to top, rgba(var(--body-yellowgradient)), rgba(var(--body-bluegradient)));
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;    
+}
+ 
+/*Flower background*/
 .default-site {
-    font-family: 'Hachi Maru Pop', Arial, Helvetica, sans-serif;
-    font-size: var(--standard-font-size);
-    background-color: rgba(240, 248, 255, 0.87);
-    border-radius: 10px; /*Future reference, 0px phone*/
-    padding: 10px; 
-    margin: 0 auto; /*Future reference, 0px phone*/
-    justify-content: center; /*Remove the background on phone*/
-    
-    min-height: 100dvh;
     display: grid;
-    position: absolute;
-    top: 0;
-    left: 0;
-    grid-template-columns: 1fr, 1fr;
-    grid-template-rows: minmax(0, 1fr);
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
     grid-template-areas: 
     "header main"
     "header main"
     "footer footer"
     ;
-
-}
-
-
-
-@media screen and (max-width: 375px){
-    .default-site {
-        grid-template-columns: 1fr;
-        grid-template-rows: minmax(0, 1fr);
-        grid-template-areas: 
-        "header"
-        "main"
-        "footer"
-        ;
-
-        border-radius: 0px; /*Future reference, 0px phone*/
-        padding: 10px;
-        margin: 0;
-    }
     
+    background-color: rgba(240, 248, 255, 0.714);
+    background-size: 100%;
+    background-image: url(images/flower-image.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    border-radius: 18px; 
+    padding: 12px;
+    margin: 0 auto;
+    margin-top: 120px;
+    margin-bottom: 120px; 
+    max-width: 600px;
 }
 
-@media screen and (max-width: 600px){
-    
-     .default-site {
-        grid-template-columns: 1fr;
-        grid-template-rows: minmax(0, 1fr);
-        grid-template-areas: 
-        "header"
-        "main"
-        "footer"
-        ;
-        
-        border-radius: 0px; /*Future reference, 0px phone*/
-        padding: 10px;
-        margin: 10px;
-    }
-}
-
-/*media queries: 375px and up*/
-/*media queries: 400px and up*/
-/*media queries: 600px and up*/
-/*media queries: 600px and up*/
-
-
-
-
+/*Profile and header*/
 header {
+    padding: 0;
+    margin: 0;
+}
+
+.profile {    
+    width: 100%;
     grid-area: header;
-}
-
-.nav-links {
-    list-style: none;
-    padding: 0; 
     display: flex;
-    flex-direction: row;
+    justify-content: center;
     align-items: center;
-    font-size: var(--standard-font-size);
-    gap: 10px;
-    justify-content: space-evenly;
-    background-color: rgba(0, 0, 255, 0.319);
-
-    li {
-        
-    background-color: var(--button-color);
-    color: var(--standard-text-color);
-    border: none;
-    padding: 10px 20px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 16px;
-    margin: 4px 2px;
-    cursor: pointer;
-    }
-}
-
-
-
-/* .profileImageContainer {
-    display:grid;
-    grid-template-columns: 1fr, min-content, auto;
-    grid-template-rows: 1fr, auto;
-    grid-template-areas: 
-    ".      profile-area       ."
-    "logo logo logo";
-    
-    
-
-    img {
-        grid-area: logo;
-        width: 20px;
-        height: 20px;
-    }
-} */
-#profileImage {
-    grid-area: profile-area;
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    
+    flex-direction: column;
 } 
 
-h1 {
-    font-family: 'Water Brush', Arial, Helvetica, sans-serif;
-    color: var(--header-text-color);
-    font-size: 30px;
+#profile-image {
+    max-width: 150px;
+    border-radius: 50%;
     
 }
 
-p {
-    font-family: 'Autour One', Arial, Helvetica, sans-serif;
-    color: var(--standard-text-color);
-}
-
-
-
-.active {
-    
-    background: rgb(232, 232, 31);
-}
-
-#profile {
-         background: linear-gradient(to top, rgba(var(--section1-dark-yellow)), rgba(var(--section1-light-yellow), 1));
-         border-radius: 5%;
-         
-         
-
-}
-
-#section1 {
-         background-color: rgba(212, 212, 255, 0.636);
-         display: hidden; /*Then visibility hidden*/
-
+/*Navigation to the sections*/
+.section-links {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: var(--small-text);
     
 }
+    
 
-#section2 {
-        background-color: rgba(255, 212, 212, 0.6);
-        display: hidden;
+a {
+    text-decoration: none;
+    color: var(--hover-font);
+    background-color: var(--button-color);
+    padding: 5px;
+    border-radius: 15px;
+    font-size: var(--button-text);
+    margin: 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+a:hover, a:active {
+        background-color: var(--hover-color);
+    
+    }
+
+/*Sections*/
+.sections {
+    grid-area: main;
+    width: 100%;
+    max-width: 500px;
+    margin-top: 10px;
+    padding: 14px;
+    background-color: var(--section-color);
+    border-radius: 12%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* #about {
+    background-image; url();
 
 }
 
-#section3 {
-        background-color: rgba(212, 255, 219, 0.671);
-        display: hidden;
-
+#art {
+    background-image; url();
+    
+}
+#program {
+    background-image; url();
+    
+} */
+#posts {
+    height: 100%;
+/*     background-image: url(images/recentposts/mini-mockup.png);
+    background-size: 30%;
+    background-repeat: no-repeat; */
+    
     
 }
 
-/* .icon {
-  /*   position: relative; /*They should be absolute, the sections are relative with flex...*/
-    /* top: -15px; /* Minues away from y like a math uh y, x stuff*/
-    /* right: -15px;  *//*Hard to read... hang by some corner, yk*/
-/*     border-radius: 100%;
-    border: 0.5px solid black;
-    width: 12px; */
-   /*  height: 12px;  *//*Size for the icon should be like text or fonts*/
-  /*   display: grid;
-    justify-items: center;
-    align-items: center; */
 
-/*} */
 
+/*Footer*/
 footer {
+    text-align: center;
     grid-area: footer;
-    background-color: rgb(232, 232, 31);
+    margin: 10px;
+    padding: 0;
+}
+
+/*Media queeries*/
+@media screen and (max-width: 500px){
+     
+     .default-site {
+        min-width: 300px;
+        min-height: 100dvh;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        grid-template-areas: 
+        "header"
+        "main"
+        "image"
+        "footer"
+        ;
+        background-image: none;
+        border-radius: 120px; 
+        padding: 10px;
+        margin: 10px;
+        text-align: center;
+    }
+
+    .section-links {
+        flex-direction: row;
+    }
+
+   
 }
