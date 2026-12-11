@@ -246,8 +246,11 @@ footer {
 }
 
 /*Media queeries*/
-@media screen and (max-width: 500px){
-     
+@media screen and (max-width: 1000px){
+     body {
+        display: flex;
+        justify-content: center;
+     }
      .default-site {
         min-width: 0;
         grid-template-columns: 1fr;
