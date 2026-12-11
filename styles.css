@@ -66,6 +66,11 @@ p, h1, h2 {
     word-wrap: break-word;
 }
 
+p{
+    padding: 10px;
+    text-align: center;
+}
+
 h1 {
     font-family: var(--header-fontfamily);
     color: var(--header-text-color);
@@ -162,6 +167,7 @@ a:hover, a:active {
         border-color: var(--hover-color);
     }
 
+
 /*Sections*/
 .sections {
     grid-area: main;
@@ -170,9 +176,28 @@ a:hover, a:active {
     margin-top: 10px;
     padding: 14px;
     background-color: var(--section-color);
-    border-radius: 12%;
+    border-radius: 5cap;
     display: flex;
     flex-direction: column;
+}
+
+#about{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.language-div{
+    display: flex;
+    flex-direction: column;
+    max-width: 50%;
+    justify-content: space-evenly;
+
+}
+
+.relative-img{
+    margin-top: -25%;
 }
 
 #art {
@@ -205,6 +230,11 @@ a:hover, a:active {
     width: 100%;
     max-width: fit-content;
     transform: scale(1.3, 1.3);
+}
+
+.recentposts{
+    width: 100%;
+    padding: 20px;
 }
 
 /*Footer*/
